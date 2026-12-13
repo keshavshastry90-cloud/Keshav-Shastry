@@ -37,7 +37,7 @@
       { "@type": "Organization", "name": "CreateForMe", "url": "https://createforme.in" }
     ],
     "email": "mailto:keshavshastry90@gmail.com",
-    "image": "./KeshavShastry.jpg",
+    "image": "./KeshavShastry.png",
     "knowsAbout": ["Web Development", "3D Browser Games", "Speedcubing", "Chess", "Animation", "Creative Writing", "Music Production"]
   }
   </script>
@@ -488,7 +488,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(238px, 1fr));
       gap: 18px;
-      margin-bottom: 44px;
     }
     .stat-tile {
       position: relative;
@@ -542,41 +541,6 @@
     }
     .stat-title { font-weight: 700; font-size: 0.96rem; color: var(--text-main); margin-bottom: 4px; }
     .stat-meta { font-size: 0.75rem; color: var(--text-muted); border-top: 1px dashed var(--border-light); padding-top: 9px; margin-top: 10px; }
-
-    /* Interactive Progress Chart Box */
-    .chart-panel {
-      background: linear-gradient(145deg, #050811 0%, #0F172A 100%);
-      color: #fff;
-      border-radius: 24px;
-      padding: 36px;
-      border: 1px solid rgba(96, 165, 250, 0.32);
-      box-shadow: 0 24px 60px rgba(5, 8, 17, 0.35), var(--shadow-glow-blue);
-    }
-    .chart-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 26px;
-    }
-    .chart-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chart-tab {
-      padding: 9px 15px;
-      border-radius: 11px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #94A3B8;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      transition: all 0.2s ease;
-    }
-    .chart-tab.active, .chart-tab:hover {
-      background: var(--accent-blue);
-      color: #fff;
-      border-color: var(--accent-blue);
-    }
-    .svg-chart-wrap { width: 100%; overflow-x: auto; }
 
     /* Grand 3D Speedcubing Showcase */
     .cube-showcase {
@@ -979,10 +943,10 @@
         <div class="portrait-card tilt-3d">
           <div class="portrait-img-wrap">
             <img
-              src="./KeshavShastry.jpg"
+              src="./KeshavShastry.png"
               alt="Keshav Shastry — Founder of Shastry Group and Co-Founder of CreateForMe"
               class="portrait-img"
-              onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 460%27%3E%3Crect width=%27400%27 height=%27460%27 fill=%27%230B1120%27/%3E%3Ccircle cx=%27200%27 cy=%27175%27 r=%2774%27 fill=%27%231E293B%27 stroke=%27%23D4AF37%27 stroke-width=%273%27/%3E%3Ctext x=%27200%27 y=%27193%27 text-anchor=%27middle%27 fill=%27%23FFFFFF%27 font-family=%27Georgia,serif%27 font-size=%2754%27 font-weight=%27700%27%3EKS%3C/text%3E%3Ctext x=%27200%27 y=%27305%27 text-anchor=%27middle%27 fill=%27%2393C5FD%27 font-family=%27monospace%27 font-size=%2714%27%3EKeshavShastry.jpg%3C/text%3E%3Ctext x=%27200%27 y=%27330%27 text-anchor=%27middle%27 fill=%27%2364748B%27 font-family=%27sans-serif%27 font-size=%2712%27%3EPlace KeshavShastry.jpg in repo root%3C/text%3E%3C/svg%3E';"
+              onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 460%27%3E%3Crect width=%27400%27 height=%27460%27 fill=%27%230B1120%27/%3E%3Ccircle cx=%27200%27 cy=%27175%27 r=%2774%27 fill=%27%231E293B%27 stroke=%27%23D4AF37%27 stroke-width=%273%27/%3E%3Ctext x=%27200%27 y=%27193%27 text-anchor=%27middle%27 fill=%27%23FFFFFF%27 font-family=%27Georgia,serif%27 font-size=%2754%27 font-weight=%27700%27%3EKS%3C/text%3E%3Ctext x=%27200%27 y=%27305%27 text-anchor=%27middle%27 fill=%27%2393C5FD%27 font-family=%27monospace%27 font-size=%2714%27%3EKeshavShastry.png%3C/text%3E%3Ctext x=%27200%27 y=%27330%27 text-anchor=%27middle%27 fill=%27%2364748B%27 font-family=%27sans-serif%27 font-size=%2712%27%3EPlace KeshavShastry.png in repo root%3C/text%3E%3C/svg%3E';"
             />
             <div class="portrait-badge">
               <div>
@@ -1204,23 +1168,6 @@
           </div>
           <div class="stat-meta">5,000+ Chicken Dinners (~33.3% Win Rate) &bull; Dec 2026</div>
         </div>
-      </div>
-
-      <!-- Interactive Progress Over Time Chart -->
-      <div class="chart-panel reveal-up">
-        <div class="chart-header">
-          <div>
-            <span style="font-family:var(--font-mono);font-size:0.75rem;color:#60A5FA;letter-spacing:0.12em;text-transform:uppercase;">MULTI-YEAR TRAJECTORY</span>
-            <h3 style="font-family:var(--font-serif);font-size:1.65rem;margin-top:4px;">Cumulative Growth Over Time (2021 – 2026)</h3>
-          </div>
-          <div class="chart-tabs" role="tablist">
-            <button class="chart-tab active" data-chart="cubing">Cube Solves (330K+)</button>
-            <button class="chart-tab" data-chart="videos">Videos &amp; Views (1.1M+)</button>
-            <button class="chart-tab" data-chart="publishing">Books, Songs &amp; Comics</button>
-            <button class="chart-tab" data-chart="gaming">Gaming Milestones</button>
-          </div>
-        </div>
-        <div class="svg-chart-wrap" id="progressChartContainer"></div>
       </div>
     </div>
   </section>
@@ -2043,107 +1990,7 @@
         });
       });
 
-      /* 6. Interactive Multi-Tab SVG Progress Chart */
-      const chartDataSets = {
-        cubing: {
-          label: 'Cumulative 3x3 Rubik\'s Cube Solves',
-          color: '#60A5FA',
-          points: [
-            { year: '2021', val: 25000, display: '25K' },
-            { year: '2022', val: 78000, display: '78K' },
-            { year: '2023', val: 145000, display: '145K' },
-            { year: '2024', val: 215000, display: '215K' },
-            { year: '2025', val: 280000, display: '280K' },
-            { year: '2026', val: 330000, display: '330K+' }
-          ]
-        },
-        videos: {
-          label: 'Cumulative Video Views Across Channels',
-          color: '#34D399',
-          points: [
-            { year: '2021', val: 45000, display: '45K' },
-            { year: '2022', val: 190000, display: '190K' },
-            { year: '2023', val: 420000, display: '420K' },
-            { year: '2024', val: 690000, display: '690K' },
-            { year: '2025', val: 920000, display: '920K' },
-            { year: '2026', val: 1100000, display: '1.1M+' }
-          ]
-        },
-        publishing: {
-          label: 'Combined Books, Songs & Comics Published',
-          color: '#FACC15',
-          points: [
-            { year: '2021', val: 12, display: '12' },
-            { year: '2022', val: 45, display: '45' },
-            { year: '2023', val: 110, display: '110' },
-            { year: '2024', val: 185, display: '185' },
-            { year: '2025', val: 240, display: '240' },
-            { year: '2026', val: 280, display: '280+' }
-          ]
-        },
-        gaming: {
-          label: 'Combined Competitive Matches (BGMI + Sachin Saga)',
-          color: '#F87171',
-          points: [
-            { year: '2021', val: 2400, display: '2.4K' },
-            { year: '2022', val: 6100, display: '6.1K' },
-            { year: '2023', val: 10800, display: '10.8K' },
-            { year: '2024', val: 15400, display: '15.4K' },
-            { year: '2025', val: 19200, display: '19.2K' },
-            { year: '2026', val: 22000, display: '22K+' }
-          ]
-        }
-      };
-
-      const chartContainer = document.getElementById('progressChartContainer');
-      function renderSvgChart(key) {
-        if (!chartContainer || !chartDataSets[key]) return;
-        const ds = chartDataSets[key];
-        const w = 820, h = 255, padL = 54, padR = 44, padT = 36, padB = 42;
-        const maxVal = Math.max(...ds.points.map(p => p.val));
-        const plotW = w - padL - padR;
-        const plotH = h - padT - padB;
-
-        const coords = ds.points.map((p, i) => {
-          const x = padL + (i / (ds.points.length - 1)) * plotW;
-          const y = padT + plotH - (p.val / maxVal) * plotH;
-          return { ...p, x, y };
-        });
-
-        const polyPoints = coords.map(c => `${c.x},${c.y}`).join(' ');
-        const areaPoints = `${coords[0].x},${padT + plotH} ${polyPoints} ${coords[coords.length - 1].x},${padT + plotH}`;
-
-        chartContainer.innerHTML = `
-          <svg viewBox="0 0 ${w} ${h}" width="100%" height="255" role="img" aria-label="${ds.label}">
-            <defs>
-              <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="${ds.color}" stop-opacity="0.38" />
-                <stop offset="100%" stop-color="${ds.color}" stop-opacity="0.0" />
-              </linearGradient>
-            </defs>
-            <line x1="${padL}" y1="${padT + plotH}" x2="${w - padR}" y2="${padT + plotH}" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
-            <line x1="${padL}" y1="${padT}" x2="${w - padR}" y2="${padT}" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4" stroke-width="1" />
-            <polygon points="${areaPoints}" fill="url(#chartGrad)" />
-            <polyline fill="none" stroke="${ds.color}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="${polyPoints}" />
-            ${coords.map(c => `
-              <circle cx="${c.x}" cy="${c.y}" r="6" fill="#050811" stroke="${ds.color}" stroke-width="3" />
-              <text x="${c.x}" y="${c.y - 13}" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">${c.display}</text>
-              <text x="${c.x}" y="${h - 14}" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="12">${c.year}</text>
-            `).join('')}
-          </svg>
-        `;
-      }
-      renderSvgChart('cubing');
-
-      document.querySelectorAll('[data-chart]').forEach(tab => {
-        tab.addEventListener('click', () => {
-          document.querySelectorAll('[data-chart]').forEach(t => t.classList.remove('active'));
-          tab.classList.add('active');
-          renderSvgChart(tab.getAttribute('data-chart'));
-        });
-      });
-
-      /* 7. Verified Clipboard Copy Button */
+      /* 6. Verified Clipboard Copy Button */
       const copyEmailBtn = document.getElementById('copyEmailBtn');
       if (copyEmailBtn) {
         copyEmailBtn.addEventListener('click', async () => {
@@ -2181,7 +2028,7 @@
         });
       }
 
-      /* 8. Keyboard-Accessible Modal with Focus Trap */
+      /* 7. Keyboard-Accessible Modal with Focus Trap */
       const awardModal = document.getElementById('awardModal');
       const closeModalBtn = document.getElementById('closeModalBtn');
       const modalDoneBtn = document.getElementById('modalDoneBtn');
@@ -2232,7 +2079,7 @@
         });
       }
 
-      /* 9. Upgraded Three.js 3x3 Rubik's Cube with Specular Stickers & Orbiting Light Particles */
+      /* 8. Upgraded Three.js 3x3 Rubik's Cube with Specular Stickers & Orbiting Light Particles */
       const cubeContainer = document.getElementById('cubeContainer');
       const cubeBoostBtn = document.getElementById('cubeBoostBtn');
 
